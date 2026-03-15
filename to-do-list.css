@@ -1,0 +1,85 @@
+body {
+    background-color: #000000;
+    background-image: url('download.jfif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+p{
+    height: 5px;
+}
+div{
+    background-color: #49b4e6;;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+#todo-input {
+    padding: 10px;
+    width: 200px;
+    margin-right: 10px;
+}
+
+#add-btn {
+    padding: 10px 20px;
+    background-color: rgb(14, 243, 44);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#add-btn:hover {
+    background-color: #080808;
+}
+
+#todo-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+#todo-list li {
+    background-color: #101010;
+    color: rgb(243, 234, 234);
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#todo-list li button {
+    background-color: #f71404;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+#todo-list  button:hover {
+    background-color: #101010;
+}
+#todo-list:hover {
+    background-color: rgba(54, 54, 54, 0.586);
+
+}#todo-list :hover {
+  background-color: #09f428;
+}
+/* div:hover {
+background-color: #08c6f0;
+} */
+#todo-list li:hover {
+  background-color: #00000062;  
+}
+#todo-input:hover{
+    background-color: white;
+}
+
+
+ /* body{
+    background-image: 
+\Users\asus\OneDrive - BidPoint\Pictures\project images;
+ } */
